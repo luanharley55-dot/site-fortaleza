@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fortaleza Esporte Clube - Títulos</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Fortaleza Esporte Clube</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="Site.html">Página Inicial</a></li>
+    <li><a href="história.html">História</a></li>
+    <li><a href="titulos.html">Títulos</a></li>
+    <li><a href="elenco.html">Elenco</a></li>
+    <li><a href="contatos.html">Contatos</a></li>
+  </ul>
+</nav>
+
+<section class="midia">
+  <img src="serieb.png" alt="Taça da Série B 2018 - Fortaleza" style="width: 300px; max-width: 100%; border-radius: 8px;">
+  <img src="fortaleza.png" alt="Escudo do Fortaleza" style="width: 150px; height: auto;">
+</section>
+
+<section>
+  <h2 style="color: #003876; margin-bottom: 10px;">Conquistas</h2>
+  <p style="margin-bottom: 20px;">
+    Com mais de um século de história, o Fortaleza coleciona títulos importantes no cenário estadual, regional e nacional, além de campanhas históricas na América do Sul:
+  </p>
+
+  <ul style="list-style-type: none; padding-left: 0; line-height: 2;">
+    <li style="padding: 8px; border-bottom: 1px solid #eee;">🏆 <strong>Campeonato Brasileiro - Série B (1 título):</strong> 2018 (Campeão no ano do Centenário)</li>
+    <li style="padding: 8px; border-bottom: 1px solid #eee;">🏆 <strong>Copa do Nordeste (3 títulos):</strong> 2019, 2022 e 2024</li>
+    <li style="padding: 8px; border-bottom: 1px solid #eee;">🏆 <strong>Torneio Norte-Nordeste (1 título):</strong> 1970</li>
+    <li style="padding: 8px; border-bottom: 1px solid #eee;">🏆 <strong>Campeonato Cearense (47 títulos):</strong> (Maior campeão estadual do estado)</li>
+    <li style="padding: 8px; border-bottom: 1px solid #eee;">🥈 <strong>Vice-Campeão da Copa Sul-Americana:</strong> 2023 (Campanha histórica internacional)</li>
+    <li style="padding: 8px;">🥈 <strong>Vice-Campeão Brasileiro - Série A:</strong> 1960 e 1968 (Taça Brasil)</li>
+  </ul>
+
+  <div style="text-align: center; margin-top: 30px; padding: 20px; background-color: #f4f6f9; border-radius: 8px;">
+    <h3 style="color: #003876; margin-bottom: 15px;">Teste a Interatividade!</h3>
+    <button onclick="mostrarMensagem()" style="background-color: #d31820; color: white; border: none; padding: 12px 24px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer;">
+      Clique Aqui
+    </button>
+    <p id="mensagem-interativa" style="margin-top: 15px; font-weight: bold; color: #003876; text-align: center;">
+      O Fortaleza é o maior time do Nordeste! 🦁🔴🔵⚪
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>EEEP GONZAGA MOTA - Desenvolvido por Luan Harley &copy; 2026</p>
+</footer>
+
+<script>
+  function mostrarMensagem() {
+    const frases = [
+      "O Fortaleza é o único do estado a jogar Libertadores! 🦁🔴🔵⚪",
+      "Único campão Nacional! 🏆",
+      "Tricampeão da Copa do Nordeste (2019, 2022 e 2024)! 🔥",
+      "Final da Sul-Americana! 💪"
+    ];
+    const texto = document.getElementById("mensagem-interativa");
+    const sorteio = frases[Math.floor(Math.random() * frases.length)];
+    texto.innerText = sorteio;
+  }
+</script>
+
+</body>
+</html>
